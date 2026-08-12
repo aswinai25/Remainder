@@ -1,6 +1,6 @@
-# Better Day Reminder App
+# Remainder
 
-Better Day is a responsive reminder and daily routine app built with React and Vite. It is currently deployed as a frontend-only PWA with local persistence, browser notifications, and install support.
+Remainder is a responsive reminder and daily routine app built with React and Vite. It is currently deployed as a frontend-only PWA with local persistence, browser notifications, and install support.
 
 ## Features
 
@@ -38,15 +38,15 @@ If you later want cross-device sync or team sharing, you can add a backend and S
 
 1. Install dependencies:
 
-	```bash
-	npm install
-	```
+   ```bash
+   npm install
+   ```
 
 2. Start the development server:
 
-	```bash
-	npm run dev
-	```
+   ```bash
+   npm run dev
+   ```
 
 3. Open the local URL printed by Vite.
 
@@ -89,9 +89,9 @@ Vite outputs the production bundle to `dist/`.
 2. Import the GitHub repository into Vercel.
 3. Use the default Vite build command:
 
-	```bash
-	npm run build
-	```
+   ```bash
+   npm run build
+   ```
 
 4. Set the output directory to `dist` if Vercel does not auto-detect it.
 5. Keep SPA routing enabled through `vercel.json`.
