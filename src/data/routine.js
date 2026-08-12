@@ -1,0 +1,27 @@
+export const REMINDER_LEAD_OPTIONS = [0, 5, 10, 15]
+
+export const ROUTINE = [
+  { id: 'wake-up', title: 'Wake Up', purpose: 'Start the day calmly', category: 'morning', categoryLabel: 'Morning', startTime: '05:30', endTime: null, icon: '🌅' },
+  { id: 'drink-water-freshen-up', title: 'Drink Water + Freshen Up', purpose: 'Hydration & alertness', category: 'health', categoryLabel: 'Health', startTime: '05:30', endTime: '05:45', icon: '❤️' },
+  { id: 'meditation-breathing', title: 'Meditation / Breathing', purpose: 'Mental clarity', category: 'mental_health', categoryLabel: 'Mental Health', startTime: '05:45', endTime: '06:00', icon: '🧘' },
+  { id: 'exercise', title: 'Exercise', purpose: 'Physical fitness', category: 'fitness', categoryLabel: 'Fitness', startTime: '06:00', endTime: '06:45', icon: '🏃' },
+  { id: 'cool-down-stretching', title: 'Cool Down + Stretching', purpose: 'Recovery', category: 'fitness', categoryLabel: 'Fitness', startTime: '06:45', endTime: '07:00', icon: '🏃' },
+  { id: 'bath-grooming', title: 'Bath + Grooming', purpose: 'Hygiene', category: 'personal_care', categoryLabel: 'Personal Care', startTime: '07:00', endTime: '07:30', icon: '🚿' },
+  { id: 'breakfast', title: 'Breakfast', purpose: 'Energy', category: 'nutrition', categoryLabel: 'Nutrition', startTime: '07:30', endTime: '07:50', icon: '🍎' },
+  { id: 'english-practice', title: 'English Practice', purpose: 'Communication', category: 'english', categoryLabel: 'English', startTime: '07:50', endTime: '08:10', icon: '🗣️' },
+  { id: 'get-ready-travel', title: 'Get Ready / Travel', purpose: 'College preparation', category: 'college', categoryLabel: 'College', startTime: '08:10', endTime: '08:30', icon: '🎓' },
+  { id: 'college', title: 'College', purpose: 'Classes + learning', category: 'academics', categoryLabel: 'Academics', startTime: '08:30', endTime: '16:30', icon: '📚' },
+  { id: 'water-snack-break', title: 'Water / Snack Break', purpose: 'Energy', category: 'nutrition', categoryLabel: 'Nutrition', startTime: '10:30', endTime: null, icon: '🍎' },
+  { id: 'lunch', title: 'Lunch', purpose: 'Nutrition', category: 'nutrition', categoryLabel: 'Nutrition', startTime: '13:00', endTime: '13:30', icon: '🍎' },
+  { id: 'return-snack-rest', title: 'Return + Snack + Rest', purpose: 'Recovery', category: 'rest', categoryLabel: 'Rest', startTime: '16:30', endTime: '17:00', icon: '🛋️' },
+  { id: 'coding', title: 'Coding', purpose: 'Technical growth', category: 'coding', categoryLabel: 'Coding', startTime: '17:00', endTime: '18:30', icon: '💻' },
+  { id: 'walk-outdoor-activity', title: 'Walk / Outdoor Activity', purpose: 'Refresh', category: 'fitness', categoryLabel: 'Fitness', startTime: '18:30', endTime: '19:00', icon: '🏃' },
+  { id: 'college-academics', title: 'College Academics', purpose: 'Assignments / revision', category: 'academics', categoryLabel: 'Academics', startTime: '19:00', endTime: '20:00', icon: '📚' },
+  { id: 'dinner', title: 'Dinner', purpose: 'Nutrition', category: 'nutrition', categoryLabel: 'Nutrition', startTime: '20:00', endTime: '20:30', icon: '🍎' },
+  { id: 'coding-project', title: 'Coding / Project', purpose: 'Practical skills', category: 'coding', categoryLabel: 'Coding', startTime: '20:30', endTime: '21:15', icon: '💻' },
+  { id: 'english-speaking', title: 'English Speaking', purpose: 'Fluency', category: 'english', categoryLabel: 'English', startTime: '21:15', endTime: '21:35', icon: '🗣️' },
+  { id: 'reading', title: 'Reading', purpose: 'Knowledge', category: 'personal_development', categoryLabel: 'Personal Development', startTime: '21:35', endTime: '21:50', icon: '📖' },
+  { id: 'plan-tomorrow', title: 'Plan Tomorrow', purpose: 'Organization', category: 'productivity', categoryLabel: 'Productivity', startTime: '21:50', endTime: '22:05', icon: '📝' },
+  { id: 'no-phone-relaxation', title: 'No-Phone Relaxation', purpose: 'Wind down', category: 'mental_health', categoryLabel: 'Mental Health', startTime: '22:05', endTime: '22:20', icon: '🧘' },
+  { id: 'sleep', title: 'Sleep', purpose: 'Recovery', category: 'sleep', categoryLabel: 'Sleep', startTime: '22:30', endTime: null, icon: '😴' },
+]
