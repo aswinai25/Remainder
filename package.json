@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/validate-security-head.mjs",
     "build": "vite build",
     "start": "vite preview --host 0.0.0.0 --port 4173",
     "lint": "oxlint",
